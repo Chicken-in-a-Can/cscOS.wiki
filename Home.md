@@ -7,5 +7,6 @@ Currently, I have:
  - Java (OpenJDK)
  - Bash
  - Python
+ - Go
  - C (GCC)
  - C++ (GCC)
